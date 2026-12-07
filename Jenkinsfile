@@ -11,7 +11,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/rashmi-mohan/sonar.git'
+                    url: 'https://github.com/Sinchana-lokesh/MavenSonarProject.git'
             }
         }
 
